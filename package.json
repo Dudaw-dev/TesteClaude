@@ -1,0 +1,17 @@
+{
+  "name": "calculadora",
+  "version": "1.0.0",
+  "description": "Calculadora com funções matemáticas básicas",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "calculadora",
+    "matematica",
+    "operacoes-basicas"
+  ],
+  "author": "",
+  "license": "MIT"
+}
